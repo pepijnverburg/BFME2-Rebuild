@@ -8,6 +8,8 @@
 // Extents and edges are hypotheses; byte verification alone does not establish original TU boundaries.
 // FUNCTION: BFME2 0x00004D95 size=58 name=?length@ICoord3D@@QBEHXZ evidence=N:ledger tier=B hypothesis:mm1-gap-unit
 // FUNCTION: BFME2 0x00004DCF size=11 name=?zero@ICoord3D@@QAEXXZ evidence=N:ledger tier=B hypothesis:mm1-gap-unit
+// Retail keeps an uncalled out-of-line copy of the header inline; taking its address emits it.
+void (ICoord3D::*ICoord3DZero)(void) = &ICoord3D::zero;
 // FUNCTION: BFME2 0x00004DDA size=6 name=?width@Region3D@@QBEMXZ evidence=N:ledger tier=B hypothesis:mm1-gap-unit
 // Retail keeps an uncalled out-of-line copy of the header inline; taking its address emits it.
 Real (Region3D::*Region3DWidth)(void) const = &Region3D::width;
