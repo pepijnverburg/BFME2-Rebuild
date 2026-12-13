@@ -320,7 +320,7 @@ public:
 	virtual void hordeSlot131(Real angle);	// 131 0x00469075
 	virtual void rva004690A9(const Coord3D *);	// 132 0x004690A9
 	virtual void hordeSlot133();	// 133 0x004690C8
-	virtual void *hordeSlot134();	// 134 0x0046F83E
+	virtual HordeContain *hordeSlot134();	// 134 0x0046F83E
 	virtual void hordeSlot135();	// 135 0x0046FF81
 	virtual Bool rva0046F8CD();	// 136 0x0046F8CD
 	virtual void hordeSlot137();	// 137 0x0046EC7C

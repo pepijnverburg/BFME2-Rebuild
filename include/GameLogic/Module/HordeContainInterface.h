@@ -48,6 +48,7 @@ class FXList;
 class Matrix3D;
 class Team;
 class ObjectFilter;
+class HordeContain;
 enum CommandSourceType;
 // The member lists slots 17, 30 and 67 take (STLport lists); TUs built without STLport see the same
 // slot layout with an opaque reference type.
@@ -201,7 +202,7 @@ public:
 	virtual void hordeSlot131(Real angle) = 0;	// 131 0x00469075
 	virtual void rva004690A9(const Coord3D *) = 0;	// 132 0x004690A9
 	virtual void hordeSlot133() = 0;	// 133 0x004690C8
-	virtual void *hordeSlot134() = 0;	// 134 0x0046F83E
+	virtual HordeContain *hordeSlot134() = 0;	// 134 0x0046F83E
 	virtual void hordeSlot135() = 0;	// 135 0x0046FF81
 	virtual Bool rva0046F8CD() = 0;	// 136 0x0046F8CD
 	virtual void hordeSlot137() = 0;	// 137 0x0046EC7C

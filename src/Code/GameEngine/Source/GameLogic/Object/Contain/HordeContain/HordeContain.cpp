@@ -2019,6 +2019,10 @@ void HordeContain::hordeSlot102(Int value)
 }
 
 // FUNCTION: BFME2 0x0046F83E size=7 name=?get@Rva0046F83ELeaGetter@@QBEPAXXZ evidence=?:placeholder tier=A
+HordeContain *HordeContain::hordeSlot134()
+{
+	return this;
+}
 
 // FUNCTION: BFME2 0x0046F845 size=7 name=?get@Rva0046F845ByteField@@QBEEXZ evidence=?:placeholder tier=A
 UnsignedByte HordeContain::hordeSlot149()
